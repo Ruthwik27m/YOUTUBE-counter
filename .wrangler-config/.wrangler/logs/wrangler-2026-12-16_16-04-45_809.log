@@ -1,0 +1,89 @@
+
+--- 2026-12-16T16:04:45.810Z debug
+🪵  Writing logs to "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.wrangler-config\.wrangler\logs\wrangler-2026-12-16_16-04-45_809.log"
+---
+
+--- 2026-12-16T16:04:45.809Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T16:04:45.812Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T16:04:45.898Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command started","timestamp":1797437085897,"properties":{"amplitude_session_id":1797437085845,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"d1 create","sanitizedArgs":{},"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:04:45.946Z debug
+-- START CF API REQUEST: POST https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/d1/database
+---
+
+--- 2026-12-16T16:04:45.946Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:04:45.948Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:04:45.948Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:04:45.949Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:04:47.334Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:04:47.335Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:04:47.335Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:04:47.335Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:04:47.336Z log
+✅ Successfully created DB 'creator-track-db' in region APAC
+---
+
+--- 2026-12-16T16:04:47.336Z log
+Created your new D1 database.
+
+---
+
+--- 2026-12-16T16:04:47.337Z log
+To access your new D1 Database in your Worker, add the following snippet to your configuration file:
+---
+
+--- 2026-12-16T16:04:47.337Z log
+{
+  "d1_databases": [
+    {
+      "binding": "creator_track_db",
+      "database_name": "creator-track-db",
+      "database_id": "f066ba48-35f6-45ba-bca5-b9ff06913f2e"
+    }
+  ]
+}
+---
+
+--- 2026-12-16T16:04:47.338Z log
+? Would you like Wrangler to add it on your behalf?
+---
+
+--- 2026-12-16T16:04:47.338Z log
+🤖 Using fallback value in non-interactive context: no
+---
+
+--- 2026-12-16T16:04:47.342Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command completed","timestamp":1797437087342,"properties":{"amplitude_session_id":1797437085845,"amplitude_event_id":1,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"d1 create","sanitizedArgs":{},"durationMs":1523,"currentAgentSkillsInstalled":false}}
+---

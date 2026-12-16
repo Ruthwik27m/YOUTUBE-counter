@@ -1,0 +1,396 @@
+
+--- 2026-12-16T15:58:53.362Z debug
+🪵  Writing logs to "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.wrangler-config\.wrangler\logs\wrangler-2026-12-16_15-58-53_362.log"
+---
+
+--- 2026-12-16T15:58:53.362Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T15:58:53.363Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T15:58:53.397Z log
+Attempting to login via OAuth Device Authorization Grant...
+---
+
+--- 2026-12-16T15:58:53.399Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:58:53.399Z debug
+Access switch not cached for: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:58:53.418Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command started","timestamp":1797436733417,"properties":{"amplitude_session_id":1797436733378,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":["device"],"argsCombination":"device","sanitizedCommand":"login","sanitizedArgs":{},"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T15:58:53.485Z debug
+Caching access switch for: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:58:53.486Z debug
+Fetching device authorization from https://dash.cloudflare.com/oauth2/device/auth
+---
+
+--- 2026-12-16T15:58:54.170Z log
+To authorize Wrangler, please visit:
+
+  https://dash.cloudflare.com/oauth2/device/verify
+
+and enter the code:
+
+  uE9rGvQK
+
+You have 5 minutes to approve this request.
+---
+
+--- 2026-12-16T15:58:54.171Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:58:54.171Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:58:54.171Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:58:54.171Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:58:54.856Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:58:59.868Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:58:59.868Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:58:59.868Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:58:59.868Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:00.573Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:05.581Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:05.582Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:05.582Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:05.583Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:06.304Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:11.310Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:11.311Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:11.311Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:11.312Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:11.992Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:17.004Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:17.005Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:17.005Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:17.005Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:17.648Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:22.669Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:22.670Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:22.671Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:22.671Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:23.414Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:28.419Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:28.419Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:28.419Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:28.419Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:29.085Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:34.097Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:34.098Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:34.098Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:34.098Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:34.880Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:39.884Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:39.885Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:39.885Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:39.885Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:40.722Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:45.732Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:45.732Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:45.732Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:45.733Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:46.416Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:51.430Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:51.430Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:51.431Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:51.431Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:52.309Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T15:59:57.312Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T15:59:57.312Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T15:59:57.312Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T15:59:57.312Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T15:59:58.030Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T16:00:03.035Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T16:00:03.035Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T16:00:03.036Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T16:00:03.036Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T16:00:03.760Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T16:00:08.773Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T16:00:08.773Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T16:00:08.774Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T16:00:08.774Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T16:00:09.479Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T16:00:14.484Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T16:00:14.484Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T16:00:14.485Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T16:00:14.485Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T16:00:15.193Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T16:00:20.208Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T16:00:20.209Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T16:00:20.209Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T16:00:20.209Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T16:00:20.974Z debug
+Failed to fetch auth token: 400 Bad Request
+---
+
+--- 2026-12-16T16:00:25.987Z debug
+fetching auth token grant_type=urn:ietf:params:oauth:grant-type:device_code
+---
+
+--- 2026-12-16T16:00:25.988Z debug
+Checking if domain has Access enabled: dash.cloudflare.com
+---
+
+--- 2026-12-16T16:00:25.988Z debug
+Using cached Access switch for: dash.cloudflare.com false
+---
+
+--- 2026-12-16T16:00:25.988Z debug
+Fetching auth token from https://dash.cloudflare.com/oauth2/token
+---
+
+--- 2026-12-16T16:00:26.708Z log
+Successfully logged in.
+---
+
+--- 2026-12-16T16:00:26.720Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"login user","timestamp":1797436826719,"properties":{"amplitude_session_id":1797436826712,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:00:26.723Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command completed","timestamp":1797436826723,"properties":{"amplitude_session_id":1797436733378,"amplitude_event_id":1,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":["device"],"argsCombination":"device","sanitizedCommand":"login","sanitizedArgs":{},"durationMs":93349,"currentAgentSkillsInstalled":false}}
+---

@@ -1,0 +1,210 @@
+
+--- 2026-12-16T16:01:43.764Z debug
+🪵  Writing logs to "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.wrangler-config\.wrangler\logs\wrangler-2026-12-16_16-01-43_764.log"
+---
+
+--- 2026-12-16T16:01:43.764Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T16:01:43.765Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T16:01:43.801Z log
+Getting User settings...
+---
+
+--- 2026-12-16T16:01:43.821Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command started","timestamp":1797436903821,"properties":{"amplitude_session_id":1797436903781,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"whoami","sanitizedArgs":{},"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:01:43.841Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/user
+---
+
+--- 2026-12-16T16:01:43.841Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:43.842Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:43.842Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:43.842Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:01:44.673Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:01:44.674Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.674Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.674Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:01:44.685Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts
+---
+
+--- 2026-12-16T16:01:44.685Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.685Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.686Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.687Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:01:44.688Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/memberships
+---
+
+--- 2026-12-16T16:01:44.688Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.689Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.689Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:44.689Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:01:45.147Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:01:45.148Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:45.148Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:45.148Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:01:45.853Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:01:45.854Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:45.854Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:01:45.854Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:01:45.855Z log
+👋 You are logged in with an OAuth Token, associated with the email powerboygaming81@gmail.com.
+---
+
+--- 2026-12-16T16:01:45.856Z log
+🔐 Credentials are stored in: C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.wrangler-config\.wrangler\config\default.toml
+---
+
+--- 2026-12-16T16:01:45.857Z log
+
+---
+
+--- 2026-12-16T16:01:45.858Z log
+🔓 Token Permissions:
+---
+
+--- 2026-12-16T16:01:45.858Z log
+Scope (Access)
+---
+
+--- 2026-12-16T16:01:45.858Z log
+- user (read)
+---
+
+--- 2026-12-16T16:01:45.858Z log
+- offline_access 
+---
+
+--- 2026-12-16T16:01:45.859Z log
+- workers_scripts (write)
+---
+
+--- 2026-12-16T16:01:45.859Z log
+- d1 (write)
+---
+
+--- 2026-12-16T16:01:45.859Z log
+
+---
+
+--- 2026-12-16T16:01:45.939Z log
+▲ [WARNING] Wrangler is missing some expected Oauth scopes. To fix this, run `wrangler login` to refresh your token. The missing scopes are:
+
+  - k2.read
+  - k2.write
+  - account:read
+  - workers:write
+  - workers_kv:write
+  - workers_routes:write
+  - workers_tail:read
+  - pages:write
+  - zone:read
+  - ssl_certs:write
+  - ai:write
+  - ai-search:write
+  - ai-search:run
+  - agent-memory:write
+  - queues:write
+  - pipelines:write
+  - secrets_store:write
+  - artifacts:write
+  - flagship:write
+  - containers:write
+  - cloudchamber:write
+  - connectivity:admin
+  - email_routing:write
+  - email_sending:write
+  - browser:write
+  - challenge-widgets.write
+  - billing:write
+
+
+---
+
+--- 2026-12-16T16:01:45.949Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"view accounts","timestamp":1797436905948,"properties":{"amplitude_session_id":1797436905940,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:01:45.952Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command completed","timestamp":1797436905951,"properties":{"amplitude_session_id":1797436903781,"amplitude_event_id":1,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"whoami","sanitizedArgs":{},"durationMs":2174,"currentAgentSkillsInstalled":false}}
+---

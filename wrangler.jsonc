@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "creator-track-dashboard",
+  "main": "worker/index.js",
+  "account_id": "1fa2a495e1b4630a91787341475b2c8e",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "creator-track-db",
+      "database_id": "f066ba48-35f6-45ba-bca5-b9ff06913f2e"
+    }
+  ],
+  "triggers": {
+    "crons": ["0 */6 * * *"]
+  }
+}

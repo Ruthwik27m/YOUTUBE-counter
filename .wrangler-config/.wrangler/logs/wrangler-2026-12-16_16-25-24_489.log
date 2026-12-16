@@ -1,0 +1,565 @@
+
+--- 2026-12-16T16:25:24.489Z debug
+🪵  Writing logs to "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.wrangler-config\.wrangler\logs\wrangler-2026-12-16_16-25-24_489.log"
+---
+
+--- 2026-12-16T16:25:24.489Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T16:25:24.490Z debug
+.env file not found at "C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-12-16T16:25:24.538Z debug
+Running autoconfig detection in C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs...
+---
+
+--- 2026-12-16T16:25:24.543Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command started","timestamp":1797438324543,"properties":{"amplitude_session_id":1797438324513,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"deploy","sanitizedArgs":{"path":null},"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:25:24.555Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"autoconfig_process_started","timestamp":1797438324555,"properties":{"amplitude_session_id":1797438324534,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","autoConfigId":"ffbaef68-5116-47ef-8b1a-6fc9c1550d05","command":"wrangler deploy","dryRun":false,"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:25:24.558Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"autoconfig_detection_started","timestamp":1797438324557,"properties":{"amplitude_session_id":1797438324536,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","autoConfigId":"ffbaef68-5116-47ef-8b1a-6fc9c1550d05","command":"wrangler deploy","currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:25:24.562Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"autoconfig_detection_completed","timestamp":1797438324561,"properties":{"amplitude_session_id":1797438324538,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","autoConfigId":"ffbaef68-5116-47ef-8b1a-6fc9c1550d05","configured":true,"success":true,"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:25:24.578Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"autoconfig_process_ended","timestamp":1797438324578,"properties":{"amplitude_session_id":1797438324540,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","autoConfigId":"ffbaef68-5116-47ef-8b1a-6fc9c1550d05","command":"wrangler deploy","dryRun":false,"success":true,"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:25:24.785Z debug
+Starting verifyWorkerMatchesCITag() with tag: undefined, name: creator-track-dashboard
+---
+
+--- 2026-12-16T16:25:24.785Z debug
+No WRANGLER_CI_MATCH_TAG variable provided, aborting verifyWorkerMatchesCITag()
+---
+
+--- 2026-12-16T16:25:24.793Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/services/creator-track-dashboard
+---
+
+--- 2026-12-16T16:25:24.794Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:24.794Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:24.795Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:24.795Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:26.143Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:26.144Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:26.144Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:26.144Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:26.151Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/secrets
+---
+
+--- 2026-12-16T16:25:26.151Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:26.152Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:26.152Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:26.152Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:27.093Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:27.094Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.094Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.094Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:27.102Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/deployments
+---
+
+--- 2026-12-16T16:25:27.102Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.102Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.102Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.102Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:27.968Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:27.968Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.968Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.969Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:27.970Z info
+🌀 Building list of assets...
+---
+
+--- 2026-12-16T16:25:27.972Z info
+✨ Read 1 file from the assets directory C:\Users\RUTHWIK\Documents\Codex\2026-12-14\g\outputs\public
+---
+
+--- 2026-12-16T16:25:27.973Z debug
+/index.html
+---
+
+--- 2026-12-16T16:25:27.980Z info
+🌀 Starting asset upload...
+---
+
+--- 2026-12-16T16:25:27.986Z debug
+-- START CF API REQUEST: POST https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/assets-upload-session
+---
+
+--- 2026-12-16T16:25:27.986Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.987Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.987Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:27.987Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:29.442Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:29.442Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:29.442Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:29.442Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:29.443Z info
+🌀 Found 1 new or modified static asset to upload. Proceeding with upload...
+---
+
+--- 2026-12-16T16:25:29.443Z info
++ /index.html
+---
+
+--- 2026-12-16T16:25:29.455Z debug
+-- START CF API REQUEST: POST https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/assets/upload?base64=true
+---
+
+--- 2026-12-16T16:25:29.455Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:29.455Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:29.455Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:29.456Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:31.184Z debug
+-- START CF API RESPONSE: Created 201
+---
+
+--- 2026-12-16T16:25:31.185Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:31.185Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:31.185Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:31.186Z info
+Uploaded 1 of 1 asset
+---
+
+--- 2026-12-16T16:25:31.186Z debug
+✨ /index.html
+---
+
+--- 2026-12-16T16:25:31.186Z log
+✨ Success! Uploaded 1 file (1.74 sec)
+
+---
+
+--- 2026-12-16T16:25:31.189Z log
+Total Upload: 2.51 KiB / gzip: 1.17 KiB
+---
+
+--- 2026-12-16T16:25:31.196Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/settings
+---
+
+--- 2026-12-16T16:25:31.196Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:31.196Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:31.197Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:31.197Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:32.412Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:32.412Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:32.412Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:32.413Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:32.420Z debug
+-- START CF API REQUEST: POST https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/versions
+---
+
+--- 2026-12-16T16:25:32.420Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:32.420Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:32.420Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:32.420Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:34.133Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:34.134Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:34.134Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:34.135Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:34.145Z debug
+-- START CF API REQUEST: POST https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/deployments
+---
+
+--- 2026-12-16T16:25:34.146Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:34.146Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:34.146Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:34.147Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:35.595Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:35.596Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:35.596Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:35.596Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:35.604Z debug
+-- START CF API REQUEST: PATCH https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/script-settings
+---
+
+--- 2026-12-16T16:25:35.604Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:35.605Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:35.605Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:35.605Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:37.858Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:37.859Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:37.859Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:37.859Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:37.862Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2026-12-16T16:25:37.863Z log
+Binding                            Resource         
+---
+
+--- 2026-12-16T16:25:37.864Z log
+env.DB (creator-track-db)          D1 Database      
+---
+
+--- 2026-12-16T16:25:37.865Z log
+env.ASSETS                         Assets           
+---
+
+--- 2026-12-16T16:25:37.865Z log
+
+---
+
+--- 2026-12-16T16:25:37.866Z log
+Uploaded creator-track-dashboard (10.77 sec)
+---
+
+--- 2026-12-16T16:25:37.879Z debug
+-- START CF API REQUEST: GET https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/workers/creator-track-dashboard
+---
+
+--- 2026-12-16T16:25:37.879Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:37.879Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:37.880Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:37.880Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:38.735Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:38.735Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:38.735Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:38.736Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:38.743Z debug
+-- START CF API REQUEST: POST https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/subdomain
+---
+
+--- 2026-12-16T16:25:38.743Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:38.744Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:38.744Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:38.744Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:39.912Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:39.912Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:39.912Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:39.912Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:39.917Z debug
+-- START CF API REQUEST: PUT https://api.cloudflare.com/client/v4/accounts/1fa2a495e1b4630a91787341475b2c8e/workers/scripts/creator-track-dashboard/schedules
+---
+
+--- 2026-12-16T16:25:39.918Z debug
+QUERY STRING: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:39.918Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:39.918Z debug
+INIT: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:39.919Z debug
+-- END CF API REQUEST
+---
+
+--- 2026-12-16T16:25:40.955Z debug
+-- START CF API RESPONSE: OK 200
+---
+
+--- 2026-12-16T16:25:40.956Z debug
+HEADERS: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:40.956Z debug
+RESPONSE: omitted; set WRANGLER_LOG_SANITIZE=false to include sanitized data
+---
+
+--- 2026-12-16T16:25:40.957Z debug
+-- END CF API RESPONSE
+---
+
+--- 2026-12-16T16:25:40.958Z log
+Deployed creator-track-dashboard triggers (3.09 sec)
+---
+
+--- 2026-12-16T16:25:40.959Z log
+  https://creator-track-dashboard.powerboygaming81.workers.dev
+---
+
+--- 2026-12-16T16:25:40.960Z log
+  schedule: 0 */6 * * *
+---
+
+--- 2026-12-16T16:25:40.962Z log
+Current Version ID: cb75226c-8ebb-4c43-b3ce-4c9f264aefa9
+---
+
+--- 2026-12-16T16:25:40.985Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"deploy worker script","timestamp":1797438340984,"properties":{"amplitude_session_id":1797438340963,"amplitude_event_id":0,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","category":"Workers","os":"win32:x64","usesTypeScript":false,"durationMs":16283,"assetUploadDurationMs":1742,"assetUploadIsBulk":true,"assetUploadFileCount":1,"assetUploadTotalBytes":16785,"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-12-16T16:25:41.009Z debug
+Metrics dispatcher: Posting data {"deviceId":"41393b79-6a83-44e5-9593-2883a6fcfdf2","event":"wrangler command completed","timestamp":1797438341008,"properties":{"amplitude_session_id":1797438324513,"amplitude_event_id":1,"wranglerVersion":"4.174.0","wranglerMajorVersion":4,"wranglerMinorVersion":174,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home Single Language","nodeVersion":24,"packageManager":"npm","isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":true,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"deploy","sanitizedArgs":{"path":null},"durationMs":16495,"currentAgentSkillsInstalled":false}}
+---

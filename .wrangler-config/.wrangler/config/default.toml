@@ -1,0 +1,4 @@
+oauth_token = "cfoat_BipEUsR7KmFFBuN8Hz-sybCfF7aFqJAHSVSMWQkJdWo.IkOLuna8loWczk0R_vC8wuOBqxCNr25NUwiVZz3ubmo"
+expiration_time = "2026-12-16T17:00:25.701Z"
+refresh_token = "cfort_3-e_trHZ7Q2pKkeZVXT2hUIjktlsq4C9zUofQQ1HQBM.nUtoiBhsI--zHmUBsmg-uMHm2xMuArmCmGDu4SOquo0"
+scopes = [ "user:read", "offline_access", "workers_scripts:write", "d1:write" ]
