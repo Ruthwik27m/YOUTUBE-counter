@@ -9,8 +9,17 @@ const instagramHandle = 'sachintradezz';
 
 async function fetchInstagram() {
   const url = `https://api.nextcounts.com/api/instagram/user/${encodeURIComponent(instagramHandle)}/realtime`;
-  const response = await fetch(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(15000) });
-  const payload = await response.json();
+  const response = await fetch(url, {
+    headers: {
+      accept: 'application/json',
+      'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36',
+      referer: 'https://nextcounts.com/'
+    },
+    signal: AbortSignal.timeout(15000)
+  });
+  const body = await response.text();
+  let payload;
+  try { payload = JSON.parse(body); } catch { throw new Error(`Instagram data source returned non-JSON (${response.status}).`); }
   if (!response.ok || !payload?.success) throw new Error(payload?.error?.message || `Instagram data returned ${response.status}.`);
   const profile = payload.data;
   const count = Number(profile?.counts?.followers ?? profile?.reportedCount ?? profile?.currentCount);
